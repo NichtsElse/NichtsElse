@@ -3,7 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- <em><em> Informatics graduate from Universitas Islam Indonesia and Data Scientist at Indosat.</em></em>
+
+- <em><em> Focused on Data Science, Machine Learning, Generative AI, and MLOps workflows (Python, Jupyter, MLflow, CI/CD).</em></em>
+
+- <em><em> Also exploring full-stack and containerized application development (JavaScript, Laravel/Blade, Docker).</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
